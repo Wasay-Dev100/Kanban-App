@@ -44,7 +44,7 @@ export default function App() {
 					if (signInError) throw signInError;
 					data = signInData;
 				}
-				// Verify we actually have a session before proceeding
+				// Verifying session before proceeding
 				const hasSession = !!data?.session?.user?.id;
 				if (!cancelled) setSessionReady(hasSession);
 			} catch (e) {
